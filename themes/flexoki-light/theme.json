@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "flexoki-light",
+  "name": "Flexoki Light",
+  "mode": "light",
+  "group": "classic",
+  "colors": {
+    "accent": "#205EA6",
+    "background": "#FFFCF0",
+    "surface": "#E6E4D9",
+    "text": "#100F0F",
+    "muted": "#878580"
+  },
+  "terminal": {
+    "background": "#fffcf0",
+    "foreground": "#100f0f",
+    "black": "#878580",
+    "brightBlack": "#878580",
+    "red": "#d14d41",
+    "brightRed": "#d8685e",
+    "green": "#879a39",
+    "brightGreen": "#99a957",
+    "yellow": "#d0a215",
+    "brightYellow": "#d7b038",
+    "blue": "#205ea6",
+    "brightBlue": "#4176b3",
+    "purple": "#ce5d97",
+    "brightPurple": "#d575a7",
+    "cyan": "#3aa99f",
+    "brightCyan": "#58b6ad",
+    "white": "#100f0f",
+    "brightWhite": "#585757"
+  },
+  "sky": {
+    "sun": "#f3e8c4",
+    "sunLow": "#eac2a0",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#040404",
+          "#070707",
+          "#0c1116",
+          "#22141b",
+          "#351c29"
+        ],
+        "hills": [
+          "#312214",
+          "#211810",
+          "#080808"
+        ],
+        "light": "#799eca",
+        "stars": 1.0,
+        "haze": "#594f54"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#060606",
+          "#0d141d",
+          "#351c29",
+          "#51283d",
+          "#4d2f15"
+        ],
+        "hills": [
+          "#3f261c",
+          "#291a14",
+          "#08090a"
+        ],
+        "light": "#dd8eb6",
+        "stars": 0.9,
+        "haze": "#7c5e6e"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#112339",
+          "#6c3450",
+          "#cf6a61",
+          "#d58540",
+          "#e0b46e"
+        ],
+        "hills": [
+          "#76422f",
+          "#492a20",
+          "#130c0f"
+        ],
+        "light": "#e3c773",
+        "stars": 0.15,
+        "haze": "#e0a470"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#18467c",
+          "#205EA6",
+          "#7986b9",
+          "#b6bca3",
+          "#b0ddd9"
+        ],
+        "hills": [
+          "#584b4f",
+          "#373032",
+          "#0a1119"
+        ],
+        "light": "#f1e3b9",
+        "stars": 0.0,
+        "haze": "#c8cdba"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#1c5392",
+          "#205EA6",
+          "#5886bc",
+          "#89cbc5",
+          "#c8e7e4"
+        ],
+        "hills": [
+          "#4c4b50",
+          "#303033",
+          "#0a1119"
+        ],
+        "light": "#f6ecd0",
+        "stars": 0.0,
+        "haze": "#a6d8d4"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#1d5595",
+          "#366eaf",
+          "#9986b6",
+          "#e18b84",
+          "#e8bb95"
+        ],
+        "hills": [
+          "#634b4e",
+          "#3e3031",
+          "#0d131a"
+        ],
+        "light": "#ecdaa1",
+        "stars": 0.0,
+        "haze": "#e8a8a3"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#622f49",
+          "#d0556c",
+          "#D14D41",
+          "#d0772b",
+          "#e0a775"
+        ],
+        "hills": [
+          "#773724",
+          "#4a2419",
+          "#1e1013"
+        ],
+        "light": "#d0772b",
+        "stars": 0.1,
+        "haze": "#dc9960"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#060606",
+          "#452334",
+          "#68324e",
+          "#d0556c",
+          "#d06236"
+        ],
+        "hills": [
+          "#522d29",
+          "#341e1c",
+          "#0e0a0c"
+        ],
+        "light": "#df827a",
+        "stars": 0.6,
+        "haze": "#dc8091"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#040404",
+          "#070707",
+          "#0c1116",
+          "#22141b",
+          "#351c29"
+        ],
+        "hills": [
+          "#312214",
+          "#211810",
+          "#080808"
+        ],
+        "light": "#799eca",
+        "stars": 1.0,
+        "haze": "#594f54"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#040404",
+          "#070707",
+          "#0c1116",
+          "#22141b",
+          "#351c29"
+        ],
+        "hills": [
+          "#312214",
+          "#211810",
+          "#080808"
+        ],
+        "light": "#799eca",
+        "stars": 1.0,
+        "haze": "#594f54"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-the-bookbinder.webp",
+    "wallpapers/02-the-map-shop.webp",
+    "wallpapers/03-attic-of-maps.webp",
+    "wallpapers/04-e-ink-distraction-free-typewriter.webp",
+    "wallpapers/05-the-clockmakers-window.webp",
+    "wallpapers/06-the-typewriter-hospital.webp",
+    "wallpapers/07-multimedia-computer-video-studio.webp"
+  ]
+}

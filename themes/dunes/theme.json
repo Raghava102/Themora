@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "dunes",
+  "name": "Dunes",
+  "mode": "dark",
+  "group": "place",
+  "colors": {
+    "accent": "#f7c55a",
+    "background": "#1a120a",
+    "surface": "#2a1d10",
+    "text": "#fcebd0",
+    "muted": "#a68a63"
+  },
+  "terminal": {
+    "background": "#1a120a",
+    "foreground": "#fcebd0",
+    "black": "#2a1d10",
+    "brightBlack": "#a68a63",
+    "red": "#d95b35",
+    "brightRed": "#df7453",
+    "green": "#a5b55a",
+    "brightGreen": "#b2c073",
+    "yellow": "#f7c55a",
+    "brightYellow": "#f8ce73",
+    "blue": "#7a93c4",
+    "brightBlue": "#8ea3cd",
+    "purple": "#c47a7a",
+    "brightPurple": "#cd8e8e",
+    "cyan": "#86b8b0",
+    "brightCyan": "#98c3bc",
+    "white": "#fcebd0",
+    "brightWhite": "#fdf1de"
+  },
+  "sky": {
+    "sun": "#fdf0d6",
+    "sunLow": "#f8cda6",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#0c0804",
+          "#120d07",
+          "#221c19",
+          "#311b0f",
+          "#442213"
+        ],
+        "hills": [
+          "#462e19",
+          "#342213",
+          "#130d08"
+        ],
+        "light": "#afbedc",
+        "stars": 1.0,
+        "haze": "#64544b"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#0e0a06",
+          "#2b2015",
+          "#492e15",
+          "#673f1b",
+          "#654f25"
+        ],
+        "hills": [
+          "#543417",
+          "#3c2612",
+          "#160f09"
+        ],
+        "light": "#f4b175",
+        "stars": 0.9,
+        "haze": "#8d6f54"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#443625",
+          "#855122",
+          "#f4aa4a",
+          "#f8cb6a",
+          "#fad994"
+        ],
+        "hills": [
+          "#91612a",
+          "#5f401d",
+          "#20140a"
+        ],
+        "light": "#fadc9c",
+        "stars": 0.15,
+        "haze": "#fad88f"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#5c6e93",
+          "#7a93c4",
+          "#b2adb9",
+          "#d8d8b6",
+          "#cfe3df"
+        ],
+        "hills": [
+          "#7a6252",
+          "#524034",
+          "#1e1c1c"
+        ],
+        "light": "#fdeece",
+        "stars": 0.0,
+        "haze": "#e2e2c8"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#6b81ac",
+          "#7a93c4",
+          "#9baed3",
+          "#b6d4d0",
+          "#ddebe9"
+        ],
+        "hills": [
+          "#71625b",
+          "#4d4139",
+          "#1e1c1c"
+        ],
+        "light": "#fdf3de",
+        "stars": 0.0,
+        "haze": "#c8dfdc"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#6e84b0",
+          "#879eca",
+          "#bf999d",
+          "#f5b77f",
+          "#fbe2ac"
+        ],
+        "hills": [
+          "#7e5b48",
+          "#543c2e",
+          "#201d1d"
+        ],
+        "light": "#fce8bd",
+        "stars": 0.0,
+        "haze": "#f8c99f"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#70331d",
+          "#e47638",
+          "#f0903a",
+          "#f7c55a",
+          "#fad994"
+        ],
+        "hills": [
+          "#905724",
+          "#5e3a19",
+          "#2a190d"
+        ],
+        "light": "#f0903a",
+        "stars": 0.1,
+        "haze": "#f9d483"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#110c06",
+          "#532817",
+          "#76351f",
+          "#e47638",
+          "#f4aa4a"
+        ],
+        "hills": [
+          "#64371a",
+          "#452714",
+          "#1a1009"
+        ],
+        "light": "#e48c72",
+        "stars": 0.6,
+        "haze": "#eb986a"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#0c0804",
+          "#120d07",
+          "#221c19",
+          "#311b0f",
+          "#442213"
+        ],
+        "hills": [
+          "#462e19",
+          "#342213",
+          "#130d08"
+        ],
+        "light": "#afbedc",
+        "stars": 1.0,
+        "haze": "#64544b"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#0c0804",
+          "#120d07",
+          "#221c19",
+          "#311b0f",
+          "#442213"
+        ],
+        "hills": [
+          "#462e19",
+          "#342213",
+          "#130d08"
+        ],
+        "light": "#afbedc",
+        "stars": 1.0,
+        "haze": "#64544b"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-niger.webp",
+    "wallpapers/02-saudi-arabia.webp",
+    "wallpapers/03-namibia.webp",
+    "wallpapers/04-algeria.webp",
+    "wallpapers/05-mauritania.webp",
+    "wallpapers/06-libya.webp",
+    "wallpapers/07-mali.webp"
+  ]
+}

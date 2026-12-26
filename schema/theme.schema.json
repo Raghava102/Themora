@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Themora theme",
+  "type": "object",
+  "required": ["id", "name", "mode", "colors", "terminal", "wallpapers"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "name": {"type": "string"},
+    "mode": {"enum": ["dark", "light"]},
+    "group": {"enum": ["udaya", "place", "classic", "field"]},
+    "colors": {
+      "type": "object",
+      "required": ["accent", "background", "surface", "text", "muted"],
+      "additionalProperties": {"$ref": "#/$defs/hex"}
+    },
+    "terminal": {
+      "type": "object",
+      "required": ["background", "foreground", "black", "red", "green", "yellow", "blue", "purple", "cyan", "white",
+                   "brightBlack", "brightRed", "brightGreen", "brightYellow", "brightBlue", "brightPurple", "brightCyan", "brightWhite"],
+      "additionalProperties": {"$ref": "#/$defs/hex"}
+    },
+    "sky": {"type": "object"},
+    "wallpapers": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+  },
+  "$defs": {"hex": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"}}
+}

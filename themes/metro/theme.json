@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "metro",
+  "name": "Metro",
+  "mode": "dark",
+  "group": "place",
+  "colors": {
+    "accent": "#ffd479",
+    "background": "#0d1320",
+    "surface": "#162033",
+    "text": "#e8eefb",
+    "muted": "#7d8aa6"
+  },
+  "terminal": {
+    "background": "#0d1320",
+    "foreground": "#e8eefb",
+    "black": "#162033",
+    "brightBlack": "#7d8aa6",
+    "red": "#ef5d6b",
+    "brightRed": "#f17581",
+    "green": "#5fc8a0",
+    "brightGreen": "#77d0ae",
+    "yellow": "#ffd479",
+    "brightYellow": "#ffda8d",
+    "blue": "#4f86f0",
+    "brightBlue": "#6998f2",
+    "purple": "#b585e8",
+    "brightPurple": "#c097eb",
+    "cyan": "#4cc3e0",
+    "brightCyan": "#67cce5",
+    "white": "#e8eefb",
+    "brightWhite": "#eff3fc"
+  },
+  "sky": {
+    "sun": "#fff4de",
+    "sunLow": "#fad3b5",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#06090e",
+          "#090d16",
+          "#121c31",
+          "#212138",
+          "#322c4c"
+        ],
+        "hills": [
+          "#1b2c4e",
+          "#15223b",
+          "#090e16"
+        ],
+        "light": "#95b6f6",
+        "stars": 1.0,
+        "haze": "#58586a"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#070a12",
+          "#152139",
+          "#322c4c",
+          "#493c68",
+          "#5c4234"
+        ],
+        "hills": [
+          "#273258",
+          "#1c2540",
+          "#0a101b"
+        ],
+        "light": "#cbaaef",
+        "stars": 0.9,
+        "haze": "#766d8e"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#21365e",
+          "#614c84",
+          "#d592a2",
+          "#f6a86b",
+          "#fcd29e"
+        ],
+        "hills": [
+          "#615776",
+          "#3e3a52",
+          "#141523"
+        ],
+        "light": "#ffe5af",
+        "stars": 0.15,
+        "haze": "#f8be90"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#3b64b4",
+          "#4f86f0",
+          "#8ea4f2",
+          "#c6d0c5",
+          "#b7e7f3"
+        ],
+        "hills": [
+          "#485d93",
+          "#2f3e63",
+          "#111b2f"
+        ],
+        "light": "#fff2d7",
+        "stars": 0.0,
+        "haze": "#d4dcd4"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#4676d3",
+          "#4f86f0",
+          "#7ba4f4",
+          "#94dbec",
+          "#cdeef6"
+        ],
+        "hills": [
+          "#415d94",
+          "#2b3e64",
+          "#111b2f"
+        ],
+        "light": "#fff6e4",
+        "stars": 0.0,
+        "haze": "#afe4f1"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#4779d8",
+          "#6192f2",
+          "#a1a4f1",
+          "#f5969f",
+          "#facead"
+        ],
+        "hills": [
+          "#4e5d93",
+          "#333e63",
+          "#141c30"
+        ],
+        "light": "#ffeec9",
+        "stars": 0.0,
+        "haze": "#f8b0b7"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#59467a",
+          "#d271aa",
+          "#ef5d6b",
+          "#f59e5b",
+          "#f8c094"
+        ],
+        "hills": [
+          "#6a4363",
+          "#432f47",
+          "#201928"
+        ],
+        "light": "#f59e5b",
+        "stars": 0.1,
+        "haze": "#f8b684"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#080c15",
+          "#3f355c",
+          "#5e4a80",
+          "#d271aa",
+          "#f27e63"
+        ],
+        "hills": [
+          "#373d6a",
+          "#252b4b",
+          "#0f121f"
+        ],
+        "light": "#f48e97",
+        "stars": 0.6,
+        "haze": "#dd94bf"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#06090e",
+          "#090d16",
+          "#121c31",
+          "#212138",
+          "#322c4c"
+        ],
+        "hills": [
+          "#1b2c4e",
+          "#15223b",
+          "#090e16"
+        ],
+        "light": "#95b6f6",
+        "stars": 1.0,
+        "haze": "#58586a"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#06090e",
+          "#090d16",
+          "#121c31",
+          "#212138",
+          "#322c4c"
+        ],
+        "hills": [
+          "#1b2c4e",
+          "#15223b",
+          "#090e16"
+        ],
+        "light": "#95b6f6",
+        "stars": 1.0,
+        "haze": "#58586a"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-the-lighthouse-and-the-city.webp",
+    "wallpapers/02-the-rooftop-bar.webp",
+    "wallpapers/03-bathtub-with-a-skyline.webp",
+    "wallpapers/04-united-arab-emirates.webp",
+    "wallpapers/05-the-midnight-bus.webp",
+    "wallpapers/06-qatar.webp",
+    "wallpapers/07-rooftop-cinema.webp"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "solitude",
+  "name": "Solitude",
+  "mode": "dark",
+  "group": "classic",
+  "colors": {
+    "accent": "#798186",
+    "background": "#101315",
+    "surface": "#101315",
+    "text": "#cacccc",
+    "muted": "#4b4e55"
+  },
+  "terminal": {
+    "background": "#101315",
+    "foreground": "#cacccc",
+    "black": "#101315",
+    "brightBlack": "#4b4e55",
+    "red": "#565d60",
+    "brightRed": "#6f7578",
+    "green": "#9fa5a9",
+    "brightGreen": "#adb2b6",
+    "yellow": "#d9dbdc",
+    "brightYellow": "#dfe0e1",
+    "blue": "#798186",
+    "brightBlue": "#8d9498",
+    "purple": "#aeaeae",
+    "brightPurple": "#bababa",
+    "cyan": "#707070",
+    "brightCyan": "#858585",
+    "white": "#cacccc",
+    "brightWhite": "#dadbdb"
+  },
+  "sky": {
+    "sun": "#f6f6f6",
+    "sunLow": "#eeefef",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#070909",
+          "#0b0d0f",
+          "#181c1e",
+          "#232627",
+          "#333537"
+        ],
+        "hills": [
+          "#272b2e",
+          "#1d2123",
+          "#0b0e0f"
+        ],
+        "light": "#afb3b6",
+        "stars": 1.0,
+        "haze": "#5a5c5d"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#090a0c",
+          "#1d2023",
+          "#333537",
+          "#494b4c",
+          "#545759"
+        ],
+        "hills": [
+          "#313537",
+          "#232729",
+          "#0e1011"
+        ],
+        "light": "#c6c6c6",
+        "stars": 0.9,
+        "haze": "#767879"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#303437",
+          "#5f6062",
+          "#c4c4c5",
+          "#dddfe0",
+          "#e6e8e8"
+        ],
+        "hills": [
+          "#65686a",
+          "#414446",
+          "#151719"
+        ],
+        "light": "#e8e9ea",
+        "stars": 0.15,
+        "haze": "#e6e7e8"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#5b6164",
+          "#798186",
+          "#a4a9ac",
+          "#c8caca",
+          "#c6c6c6"
+        ],
+        "hills": [
+          "#595e61",
+          "#3b3f41",
+          "#181b1c"
+        ],
+        "light": "#f4f4f4",
+        "stars": 0.0,
+        "haze": "#d6d7d7"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#6a7276",
+          "#798186",
+          "#9aa0a4",
+          "#a9a9a9",
+          "#d7d7d7"
+        ],
+        "hills": [
+          "#555a5e",
+          "#383d40",
+          "#181b1c"
+        ],
+        "light": "#f7f8f8",
+        "stars": 0.0,
+        "haze": "#bebebe"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#6d7479",
+          "#868e92",
+          "#afb2b3",
+          "#919698",
+          "#ecedee"
+        ],
+        "hills": [
+          "#5d6163",
+          "#3d4042",
+          "#1a1c1e"
+        ],
+        "light": "#f0f1f1",
+        "stars": 0.0,
+        "haze": "#acb0b2"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#57595a",
+          "#828687",
+          "#565d60",
+          "#d9dbdc",
+          "#e6e8e8"
+        ],
+        "hills": [
+          "#3d4345",
+          "#2a2f31",
+          "#191b1c"
+        ],
+        "light": "#d9dbdc",
+        "stars": 0.1,
+        "haze": "#e2e4e5"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#0a0c0e",
+          "#3f4243",
+          "#5c5d5e",
+          "#828687",
+          "#989c9e"
+        ],
+        "hills": [
+          "#3f4345",
+          "#2c2f31",
+          "#111415"
+        ],
+        "light": "#898e90",
+        "stars": 0.6,
+        "haze": "#a1a4a5"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#070909",
+          "#0b0d0f",
+          "#181c1e",
+          "#232627",
+          "#333537"
+        ],
+        "hills": [
+          "#272b2e",
+          "#1d2123",
+          "#0b0e0f"
+        ],
+        "light": "#afb3b6",
+        "stars": 1.0,
+        "haze": "#5a5c5d"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#070909",
+          "#0b0d0f",
+          "#181c1e",
+          "#232627",
+          "#333537"
+        ],
+        "hills": [
+          "#272b2e",
+          "#1d2123",
+          "#0b0e0f"
+        ],
+        "light": "#afb3b6",
+        "stars": 1.0,
+        "haze": "#5a5c5d"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-bus-shelter-alone.webp",
+    "wallpapers/02-the-last-phone-box.webp",
+    "wallpapers/03-the-terminal-at-the-end.webp",
+    "wallpapers/04-tram-at-the-end-of-the-line.webp",
+    "wallpapers/05-the-one-room-with-a-view.webp",
+    "wallpapers/06-the-last-westfalia.webp",
+    "wallpapers/07-empty-pool-camp.webp"
+  ]
+}

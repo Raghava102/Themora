@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "lumon",
+  "name": "Lumon",
+  "mode": "dark",
+  "group": "classic",
+  "colors": {
+    "accent": "#8bc9eb",
+    "background": "#16242d",
+    "surface": "#1b2d40",
+    "text": "#d6e2ee",
+    "muted": "#4d86b0"
+  },
+  "terminal": {
+    "background": "#16242d",
+    "foreground": "#d6e2ee",
+    "black": "#1b2d40",
+    "brightBlack": "#4d86b0",
+    "red": "#4d86b0",
+    "brightRed": "#6898bc",
+    "green": "#5e95bc",
+    "brightGreen": "#76a5c6",
+    "yellow": "#6fa4c9",
+    "brightYellow": "#85b2d1",
+    "blue": "#6fb8e3",
+    "brightBlue": "#85c3e7",
+    "purple": "#8bc9eb",
+    "brightPurple": "#9cd1ee",
+    "cyan": "#b4e4f6",
+    "brightCyan": "#bfe8f7",
+    "white": "#d6e2ee",
+    "brightWhite": "#e2ebf3"
+  },
+  "sky": {
+    "sun": "#dbe8f2",
+    "sunLow": "#cbe7f6",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#0a1014",
+          "#0f1920",
+          "#1d303c",
+          "#243844",
+          "#304857"
+        ],
+        "hills": [
+          "#2a4555",
+          "#223744",
+          "#101a20"
+        ],
+        "light": "#a9d4ee",
+        "stars": 1.0,
+        "haze": "#5b6a73"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#0c1419",
+          "#213643",
+          "#304857",
+          "#405f71",
+          "#3e5c6e"
+        ],
+        "hills": [
+          "#304d5f",
+          "#253c4a",
+          "#121d24"
+        ],
+        "light": "#aed9f1",
+        "stars": 0.9,
+        "haze": "#708794"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#315064",
+          "#50768c",
+          "#8bc9eb",
+          "#97ceed",
+          "#aad0e7"
+        ],
+        "hills": [
+          "#517b94",
+          "#385769",
+          "#17242c"
+        ],
+        "light": "#a9c8df",
+        "stars": 0.15,
+        "haze": "#b1daf2"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#538aaa",
+          "#6fb8e3",
+          "#98cdec",
+          "#c6e6f6",
+          "#e1f4fb"
+        ],
+        "hills": [
+          "#567d94",
+          "#3b5869",
+          "#1a2c36"
+        ],
+        "light": "#d4e4ef",
+        "stars": 0.0,
+        "haze": "#d4ecf8"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#62a2c8",
+          "#6fb8e3",
+          "#93caea",
+          "#d2effa",
+          "#eaf7fc"
+        ],
+        "hills": [
+          "#547c94",
+          "#3a5769",
+          "#1a2c36"
+        ],
+        "light": "#e2edf4",
+        "stars": 0.0,
+        "haze": "#ddf3fb"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#64a6cc",
+          "#7dbfe6",
+          "#9ed0ed",
+          "#8bb0cc",
+          "#c5e4f5"
+        ],
+        "hills": [
+          "#587e95",
+          "#3c5869",
+          "#1c2c37"
+        ],
+        "light": "#c5dbe9",
+        "stars": 0.0,
+        "haze": "#a8c4d9"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#4b6e82",
+          "#6ca8ce",
+          "#4d86b0",
+          "#8bc9eb",
+          "#b4dcf2"
+        ],
+        "hills": [
+          "#3b647f",
+          "#2b495d",
+          "#1a2a34"
+        ],
+        "light": "#8bc9eb",
+        "stars": 0.1,
+        "haze": "#a8d6f0"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#0e171d",
+          "#395666",
+          "#4e7388",
+          "#6ca8ce",
+          "#6ca8ce"
+        ],
+        "hills": [
+          "#3b5d71",
+          "#2c4554",
+          "#142128"
+        ],
+        "light": "#82aac8",
+        "stars": 0.6,
+        "haze": "#91beda"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#0a1014",
+          "#0f1920",
+          "#1d303c",
+          "#243844",
+          "#304857"
+        ],
+        "hills": [
+          "#2a4555",
+          "#223744",
+          "#101a20"
+        ],
+        "light": "#a9d4ee",
+        "stars": 1.0,
+        "haze": "#5b6a73"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#0a1014",
+          "#0f1920",
+          "#1d303c",
+          "#243844",
+          "#304857"
+        ],
+        "hills": [
+          "#2a4555",
+          "#223744",
+          "#101a20"
+        ],
+        "light": "#a9d4ee",
+        "stars": 1.0,
+        "haze": "#5b6a73"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-office-cubicle-1995.webp",
+    "wallpapers/02-the-empty-office-home.webp",
+    "wallpapers/03-mainframe-computer-room.webp",
+    "wallpapers/04-business-pc-green-monitor.webp",
+    "wallpapers/05-control-room-of-nothing.webp",
+    "wallpapers/06-modern-mainframe-glass-doors.webp",
+    "wallpapers/07-the-elevator-machine-room.webp"
+  ]
+}

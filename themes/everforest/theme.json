@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "everforest",
+  "name": "Everforest",
+  "mode": "dark",
+  "group": "classic",
+  "colors": {
+    "accent": "#7fbbb3",
+    "background": "#2d353b",
+    "surface": "#343f44",
+    "text": "#d3c6aa",
+    "muted": "#4f585e"
+  },
+  "terminal": {
+    "background": "#2d353b",
+    "foreground": "#d3c6aa",
+    "black": "#343f44",
+    "brightBlack": "#4f585e",
+    "red": "#e67e80",
+    "brightRed": "#ea9193",
+    "green": "#a7c080",
+    "brightGreen": "#b4c993",
+    "yellow": "#dbbc7f",
+    "brightYellow": "#e0c692",
+    "blue": "#7fbbb3",
+    "brightBlue": "#92c5be",
+    "purple": "#d699b6",
+    "brightPurple": "#dca8c1",
+    "cyan": "#83c092",
+    "brightCyan": "#96c9a2",
+    "white": "#d3c6aa",
+    "brightWhite": "#e0d7c4"
+  },
+  "sky": {
+    "sun": "#f6eedf",
+    "sunLow": "#f1d3c5",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#14181b",
+          "#202529",
+          "#344045",
+          "#424143",
+          "#544c4a"
+        ],
+        "hills": [
+          "#47544c",
+          "#3c4745",
+          "#20262a"
+        ],
+        "light": "#b2d6d1",
+        "stars": 1.0,
+        "haze": "#717072"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#191d20",
+          "#374645",
+          "#48544a",
+          "#596754",
+          "#686352"
+        ],
+        "hills": [
+          "#4e5b4e",
+          "#404b46",
+          "#222a2d"
+        ],
+        "light": "#c1d3a6",
+        "stars": 0.9,
+        "haze": "#828d7f"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#475f55",
+          "#6a7a5e",
+          "#c1be80",
+          "#dfc38c",
+          "#e8d3ac"
+        ],
+        "hills": [
+          "#798161",
+          "#596151",
+          "#282f30"
+        ],
+        "light": "#e9d7b2",
+        "stars": 0.15,
+        "haze": "#e7d2a9"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#5f8c86",
+          "#7fbbb3",
+          "#a6cdbc",
+          "#cfd8b8",
+          "#cde6d3"
+        ],
+        "hills": [
+          "#708676",
+          "#54645e",
+          "#2b373a"
+        ],
+        "light": "#f4ebd9",
+        "stars": 0.0,
+        "haze": "#dbe2ca"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#70a59e",
+          "#7fbbb3",
+          "#9fccc6",
+          "#b5d9be",
+          "#dcede0"
+        ],
+        "hills": [
+          "#6d867a",
+          "#526460",
+          "#2b373a"
+        ],
+        "light": "#f8f2e5",
+        "stars": 0.0,
+        "haze": "#c8e2ce"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#72a8a1",
+          "#8cc2bb",
+          "#c4c1b2",
+          "#efabac",
+          "#eddebf"
+        ],
+        "hills": [
+          "#7b8273",
+          "#5a625b",
+          "#2c383a"
+        ],
+        "light": "#f1e4cc",
+        "stars": 0.0,
+        "haze": "#f3c0c1"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#7e645a",
+          "#e38e80",
+          "#e67e80",
+          "#dbbc7f",
+          "#e8d3ac"
+        ],
+        "hills": [
+          "#876a61",
+          "#615451",
+          "#363234"
+        ],
+        "light": "#e09d7f",
+        "stars": 0.1,
+        "haze": "#e4cd9f"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#1d2226",
+          "#63544f",
+          "#83675c",
+          "#e38e80",
+          "#e09d80"
+        ],
+        "hills": [
+          "#636254",
+          "#4d4f4a",
+          "#282c2e"
+        ],
+        "light": "#eea5a6",
+        "stars": 0.6,
+        "haze": "#eaaaa0"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#14181b",
+          "#202529",
+          "#344045",
+          "#424143",
+          "#544c4a"
+        ],
+        "hills": [
+          "#47544c",
+          "#3c4745",
+          "#20262a"
+        ],
+        "light": "#b2d6d1",
+        "stars": 1.0,
+        "haze": "#717072"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#14181b",
+          "#202529",
+          "#344045",
+          "#424143",
+          "#544c4a"
+        ],
+        "hills": [
+          "#47544c",
+          "#3c4745",
+          "#20262a"
+        ],
+        "light": "#b2d6d1",
+        "stars": 1.0,
+        "haze": "#717072"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-bamboo-grove-hut.webp",
+    "wallpapers/02-costa-rica.webp",
+    "wallpapers/03-fire-lookout-tower.webp",
+    "wallpapers/04-canada.webp",
+    "wallpapers/05-the-apiary-in-the-park.webp",
+    "wallpapers/06-gabon.webp",
+    "wallpapers/07-nursery-of-seedlings.webp"
+  ]
+}

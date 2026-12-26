@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "music",
+  "name": "Music",
+  "mode": "dark",
+  "group": "field",
+  "colors": {
+    "accent": "#ff5c8a",
+    "background": "#1a0f1f",
+    "surface": "#28172f",
+    "text": "#fbeefe",
+    "muted": "#a084aa"
+  },
+  "terminal": {
+    "background": "#1a0f1f",
+    "foreground": "#fbeefe",
+    "black": "#28172f",
+    "brightBlack": "#a084aa",
+    "red": "#ff5c8a",
+    "brightRed": "#ff749c",
+    "green": "#7ae0b0",
+    "brightGreen": "#8ee5bc",
+    "yellow": "#ffd27a",
+    "brightYellow": "#ffd98e",
+    "blue": "#8a8cff",
+    "brightBlue": "#9c9dff",
+    "purple": "#e05cff",
+    "brightPurple": "#e574ff",
+    "cyan": "#7ad4ff",
+    "brightCyan": "#8edaff",
+    "white": "#fbeefe",
+    "brightWhite": "#fcf3fe"
+  },
+  "sky": {
+    "sun": "#fff4de",
+    "sunLow": "#ffd4b6",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#0c070e",
+          "#120a16",
+          "#231931",
+          "#32183a",
+          "#462050"
+        ],
+        "hills": [
+          "#432150",
+          "#321a3c",
+          "#130a16"
+        ],
+        "light": "#b9baff",
+        "stars": 1.0,
+        "haze": "#65526b"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#0e0811",
+          "#271e3a",
+          "#462050",
+          "#612b70",
+          "#682943"
+        ],
+        "hills": [
+          "#50245c",
+          "#391b42",
+          "#150d1a"
+        ],
+        "light": "#e98dff",
+        "stars": 0.9,
+        "haze": "#886094"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#3c3462",
+          "#7d368f",
+          "#f05cc4",
+          "#ff6c96",
+          "#ffbbae"
+        ],
+        "hills": [
+          "#8c3985",
+          "#5d285b",
+          "#1f1024"
+        ],
+        "light": "#ffe4af",
+        "stars": 0.15,
+        "haze": "#ff91b0"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#6869bf",
+          "#8a8cff",
+          "#b8a0ff",
+          "#d7c1dc",
+          "#caeeff"
+        ],
+        "hills": [
+          "#79529a",
+          "#513667",
+          "#201a31"
+        ],
+        "light": "#fff2d7",
+        "stars": 0.0,
+        "haze": "#e1d0e5"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#797be0",
+          "#8a8cff",
+          "#a7a9ff",
+          "#afe5ff",
+          "#daf3ff"
+        ],
+        "hills": [
+          "#73559a",
+          "#4e3867",
+          "#201a31"
+        ],
+        "light": "#fff6e4",
+        "stars": 0.0,
+        "haze": "#c3ecff"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#7c7ee6",
+          "#9698ff",
+          "#c897ff",
+          "#ff95b3",
+          "#ffd0ae"
+        ],
+        "hills": [
+          "#7e4e9a",
+          "#543467",
+          "#221b31"
+        ],
+        "light": "#ffedca",
+        "stars": 0.0,
+        "haze": "#ffb0c6"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#733284",
+          "#f05cc4",
+          "#ff5c8a",
+          "#ffa05c",
+          "#ffc195"
+        ],
+        "hills": [
+          "#923970",
+          "#60284e",
+          "#2c142a"
+        ],
+        "light": "#ffa05c",
+        "stars": 0.1,
+        "haze": "#ffb885"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#110a14",
+          "#552662",
+          "#79348b",
+          "#f05cc4",
+          "#ff7e73"
+        ],
+        "hills": [
+          "#622b71",
+          "#441f4f",
+          "#1a0e1f"
+        ],
+        "light": "#ff8dad",
+        "stars": 0.6,
+        "haze": "#f485d3"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#0c070e",
+          "#120a16",
+          "#231931",
+          "#32183a",
+          "#462050"
+        ],
+        "hills": [
+          "#432150",
+          "#321a3c",
+          "#130a16"
+        ],
+        "light": "#b9baff",
+        "stars": 1.0,
+        "haze": "#65526b"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#0c070e",
+          "#120a16",
+          "#231931",
+          "#32183a",
+          "#462050"
+        ],
+        "hills": [
+          "#432150",
+          "#321a3c",
+          "#130a16"
+        ],
+        "light": "#b9baff",
+        "stars": 1.0,
+        "haze": "#65526b"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-the-vinyl-basement.webp",
+    "wallpapers/02-the-recording-booth.webp",
+    "wallpapers/03-midi-computer-music-studio.webp",
+    "wallpapers/04-the-instrument-rental.webp",
+    "wallpapers/05-record-press-workshop.webp",
+    "wallpapers/06-click-wheel-music-player-subway.webp",
+    "wallpapers/07-sound-card-pc-bedroom.webp"
+  ]
+}

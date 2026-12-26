@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "chai",
+  "name": "Chai",
+  "mode": "dark",
+  "group": "udaya",
+  "colors": {
+    "accent": "#d9a067",
+    "background": "#1c1511",
+    "surface": "#2a201a",
+    "text": "#f2e4d4",
+    "muted": "#a08a76"
+  },
+  "terminal": {
+    "background": "#1c1511",
+    "foreground": "#f2e4d4",
+    "black": "#2a201a",
+    "brightBlack": "#a08a76",
+    "red": "#d96b5a",
+    "brightRed": "#df8173",
+    "green": "#a6b77a",
+    "brightGreen": "#b3c28e",
+    "yellow": "#e6c27a",
+    "brightYellow": "#eacb8e",
+    "blue": "#8aa3c4",
+    "brightBlue": "#9cb1cd",
+    "purple": "#c08aa0",
+    "brightPurple": "#c99cae",
+    "cyan": "#8ab8ad",
+    "brightCyan": "#9cc3b9",
+    "white": "#f2e4d4",
+    "brightWhite": "#f6ece1"
+  },
+  "sky": {
+    "sun": "#f9f0de",
+    "sunLow": "#f1cfb0",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#0d0908",
+          "#140f0c",
+          "#25201f",
+          "#302322",
+          "#402f30"
+        ],
+        "hills": [
+          "#343439",
+          "#2a2728",
+          "#140f0c"
+        ],
+        "light": "#b9c8dc",
+        "stars": 1.0,
+        "haze": "#645a59"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#0f0c09",
+          "#292626",
+          "#402f30",
+          "#573f44",
+          "#5f4126"
+        ],
+        "hills": [
+          "#3e3a3f",
+          "#302a2c",
+          "#16120f"
+        ],
+        "light": "#d3adbc",
+        "stars": 0.9,
+        "haze": "#816f73"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#3d4047",
+          "#6e5058",
+          "#d09078",
+          "#e3a061",
+          "#edc99a"
+        ],
+        "hills": [
+          "#725c58",
+          "#4e3f3b",
+          "#1e1615"
+        ],
+        "light": "#f0daaf",
+        "stars": 0.15,
+        "haze": "#eab888"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#687a93",
+          "#8aa3c4",
+          "#b2b6cc",
+          "#d3cab2",
+          "#d0e3de"
+        ],
+        "hills": [
+          "#676a76",
+          "#48464c",
+          "#212021"
+        ],
+        "light": "#f8edd7",
+        "stars": 0.0,
+        "haze": "#ded7c5"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#798fac",
+          "#8aa3c4",
+          "#a7bad3",
+          "#b9d4ce",
+          "#deebe8"
+        ],
+        "hills": [
+          "#636b79",
+          "#45474d",
+          "#212021"
+        ],
+        "light": "#faf3e4",
+        "stars": 0.0,
+        "haze": "#cadfda"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#7c93b0",
+          "#96acca",
+          "#bcb0c5",
+          "#e69f94",
+          "#f0caa7"
+        ],
+        "hills": [
+          "#6a6874",
+          "#49454b",
+          "#222122"
+        ],
+        "light": "#f5e7ca",
+        "stars": 0.0,
+        "haze": "#ecb7af"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#664a51",
+          "#cc7a7d",
+          "#d96b5a",
+          "#e0954f",
+          "#ebba8d"
+        ],
+        "hills": [
+          "#754f4e",
+          "#503734",
+          "#281b19"
+        ],
+        "light": "#e0954f",
+        "stars": 0.1,
+        "haze": "#e8b07b"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#120e0b",
+          "#4d383c",
+          "#6b4d56",
+          "#cc7a7d",
+          "#dc8054"
+        ],
+        "hills": [
+          "#4e444c",
+          "#393133",
+          "#1a1411"
+        ],
+        "light": "#e4978c",
+        "stars": 0.6,
+        "haze": "#d99b9e"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#0d0908",
+          "#140f0c",
+          "#25201f",
+          "#302322",
+          "#402f30"
+        ],
+        "hills": [
+          "#343439",
+          "#2a2728",
+          "#140f0c"
+        ],
+        "light": "#b9c8dc",
+        "stars": 1.0,
+        "haze": "#645a59"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#0d0908",
+          "#140f0c",
+          "#25201f",
+          "#302322",
+          "#402f30"
+        ],
+        "hills": [
+          "#343439",
+          "#2a2728",
+          "#140f0c"
+        ],
+        "light": "#b9c8dc",
+        "stars": 1.0,
+        "haze": "#645a59"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-the-tea-and-modem.webp",
+    "wallpapers/02-tea-house-and-server-rack.webp",
+    "wallpapers/03-turkey.webp",
+    "wallpapers/04-pda-stylus-coffee-shop.webp",
+    "wallpapers/05-netbook-coffee-shop.webp",
+    "wallpapers/06-lockdown-kitchen-home-office.webp",
+    "wallpapers/07-wedge-home-computer-kitchen.webp"
+  ]
+}

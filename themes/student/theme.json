@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "student",
+  "name": "Student",
+  "mode": "dark",
+  "group": "field",
+  "colors": {
+    "accent": "#ffd84d",
+    "background": "#1b2233",
+    "surface": "#26304a",
+    "text": "#eef2ff",
+    "muted": "#8b97b8"
+  },
+  "terminal": {
+    "background": "#1b2233",
+    "foreground": "#eef2ff",
+    "black": "#26304a",
+    "brightBlack": "#8b97b8",
+    "red": "#ff7a7a",
+    "brightRed": "#ff8e8e",
+    "green": "#7fd88f",
+    "brightGreen": "#92dea0",
+    "yellow": "#ffd84d",
+    "brightYellow": "#ffde68",
+    "blue": "#6b9bff",
+    "brightBlue": "#81aaff",
+    "purple": "#b49bff",
+    "brightPurple": "#bfaaff",
+    "cyan": "#7fd3f0",
+    "brightCyan": "#92daf2",
+    "white": "#eef2ff",
+    "brightWhite": "#f3f6ff"
+  },
+  "sky": {
+    "sun": "#fff5d2",
+    "sunLow": "#ffddbc",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#0c0f17",
+          "#131824",
+          "#212c43",
+          "#2d314b",
+          "#3d3d60"
+        ],
+        "hills": [
+          "#2d3d60",
+          "#25324d",
+          "#141825"
+        ],
+        "light": "#a6c3ff",
+        "stars": 1.0,
+        "haze": "#626478"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#0f131c",
+          "#25314b",
+          "#3d3d60",
+          "#524e7c",
+          "#69603c"
+        ],
+        "hills": [
+          "#36436b",
+          "#2b3553",
+          "#151b29"
+        ],
+        "light": "#cab9ff",
+        "stars": 0.9,
+        "haze": "#7d7a9d"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#334670",
+          "#685e99",
+          "#dabaa6",
+          "#ffdc5f",
+          "#ffe68b"
+        ],
+        "hills": [
+          "#6f7083",
+          "#4c4f62",
+          "#1d2032"
+        ],
+        "light": "#ffe894",
+        "stars": 0.15,
+        "haze": "#ffe587"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#5074bf",
+          "#6b9bff",
+          "#9eb4ff",
+          "#d9e6c5",
+          "#ccedf9"
+        ],
+        "hills": [
+          "#596da3",
+          "#3f4e74",
+          "#1d273e"
+        ],
+        "light": "#fff3ca",
+        "stars": 0.0,
+        "haze": "#e2ecd4"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#5e88e0",
+          "#6b9bff",
+          "#90b4ff",
+          "#b2e5f6",
+          "#dbf3fb"
+        ],
+        "hills": [
+          "#546da3",
+          "#3c4e74",
+          "#1d273e"
+        ],
+        "light": "#fff7db",
+        "stars": 0.0,
+        "haze": "#c5ecf8"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#608ce6",
+          "#7aa5ff",
+          "#acb4ff",
+          "#ffce9f",
+          "#ffeca6"
+        ],
+        "hills": [
+          "#5e6da3",
+          "#424e74",
+          "#1f283e"
+        ],
+        "light": "#ffefb8",
+        "stars": 0.0,
+        "haze": "#ffdab7"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#60588f",
+          "#daa7b5",
+          "#ffb36b",
+          "#ffd84d",
+          "#ffe68b"
+        ],
+        "hills": [
+          "#7c6d6e",
+          "#534e56",
+          "#2a2834"
+        ],
+        "light": "#ffb36b",
+        "stars": 0.1,
+        "haze": "#ffe27a"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#121621",
+          "#494670",
+          "#645c95",
+          "#daa7b5",
+          "#ffc65c"
+        ],
+        "hills": [
+          "#444e7d",
+          "#333c5e",
+          "#1a1d2d"
+        ],
+        "light": "#ffa2a2",
+        "stars": 0.6,
+        "haze": "#e3bdc8"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#0c0f17",
+          "#131824",
+          "#212c43",
+          "#2d314b",
+          "#3d3d60"
+        ],
+        "hills": [
+          "#2d3d60",
+          "#25324d",
+          "#141825"
+        ],
+        "light": "#a6c3ff",
+        "stars": 1.0,
+        "haze": "#626478"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#0c0f17",
+          "#131824",
+          "#212c43",
+          "#2d314b",
+          "#3d3d60"
+        ],
+        "hills": [
+          "#2d3d60",
+          "#25324d",
+          "#141825"
+        ],
+        "light": "#a6c3ff",
+        "stars": 1.0,
+        "haze": "#626478"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-study-with-two-chairs.webp",
+    "wallpapers/02-the-glasshouse-library.webp",
+    "wallpapers/03-school-computer-classroom.webp",
+    "wallpapers/04-dormer-window-desk.webp",
+    "wallpapers/05-early-web-browser-dorm.webp",
+    "wallpapers/06-the-bookmobile.webp",
+    "wallpapers/07-green-childrens-laptop.webp"
+  ]
+}

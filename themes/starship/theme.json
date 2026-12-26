@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "starship",
+  "name": "Starship",
+  "mode": "dark",
+  "group": "classic",
+  "colors": {
+    "accent": "#ff9f0a",
+    "background": "#1c1c1e",
+    "surface": "#2c2c2e",
+    "text": "#f5f5f7",
+    "muted": "#98989d"
+  },
+  "terminal": {
+    "background": "#1c1c1e",
+    "foreground": "#f5f5f7",
+    "black": "#2c2c2e",
+    "brightBlack": "#98989d",
+    "red": "#ff5f4a",
+    "brightRed": "#ff7765",
+    "green": "#ff9f0a",
+    "brightGreen": "#ffad2f",
+    "yellow": "#ffc27a",
+    "brightYellow": "#ffcb8e",
+    "blue": "#8fb8de",
+    "brightBlue": "#a0c3e3",
+    "purple": "#ff8fa3",
+    "brightPurple": "#ffa0b1",
+    "cyan": "#a6dcef",
+    "brightCyan": "#b3e1f1",
+    "white": "#f5f5f7",
+    "brightWhite": "#f8f8f9"
+  },
+  "sky": {
+    "sun": "#fff0de",
+    "sunLow": "#ffbca8",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#0d0d0e",
+          "#141415",
+          "#25282d",
+          "#372a2e",
+          "#4e353b"
+        ],
+        "hills": [
+          "#353e48",
+          "#2b3037",
+          "#141416"
+        ],
+        "light": "#bcd4eb",
+        "stars": 1.0,
+        "haze": "#695f62"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#0f0f10",
+          "#2a2f35",
+          "#4e353b",
+          "#6e454e",
+          "#693729"
+        ],
+        "hills": [
+          "#44434d",
+          "#33333a",
+          "#161719"
+        ],
+        "light": "#ffb1bf",
+        "stars": 0.9,
+        "haze": "#92747a"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#3e4b58",
+          "#8e5660",
+          "#ff7c70",
+          "#ff7950",
+          "#ffbb95"
+        ],
+        "hills": [
+          "#835c60",
+          "#584144",
+          "#221c1e"
+        ],
+        "light": "#ffdaaf",
+        "stars": 0.15,
+        "haze": "#ff9a7c"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#6b8aa6",
+          "#8fb8de",
+          "#c0c2db",
+          "#e4c8c0",
+          "#dbf1f9"
+        ],
+        "hills": [
+          "#6d7586",
+          "#4b505b",
+          "#22262c"
+        ],
+        "light": "#ffedd7",
+        "stars": 0.0,
+        "haze": "#ebd6d0"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#7ea2c3",
+          "#8fb8de",
+          "#abcae6",
+          "#caeaf5",
+          "#e6f5fb"
+        ],
+        "hills": [
+          "#65788a",
+          "#47525d",
+          "#22262c"
+        ],
+        "light": "#fff3e4",
+        "stars": 0.0,
+        "haze": "#d7eff8"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#81a6c8",
+          "#9abfe1",
+          "#d5bbd0",
+          "#ff9789",
+          "#ffb49e"
+        ],
+        "hills": [
+          "#747383",
+          "#4f4f59",
+          "#23272c"
+        ],
+        "light": "#ffe7ca",
+        "stars": 0.0,
+        "haze": "#ffb1a6"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#82505a",
+          "#ff7776",
+          "#ff5f4a",
+          "#ff6a3d",
+          "#ff9e81"
+        ],
+        "hills": [
+          "#835253",
+          "#583b3d",
+          "#2e2020"
+        ],
+        "light": "#ff6a3d",
+        "stars": 0.1,
+        "haze": "#ff8f6e"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#121214",
+          "#603e46",
+          "#89535e",
+          "#ff7776",
+          "#ff6444"
+        ],
+        "hills": [
+          "#594e5a",
+          "#403941",
+          "#1c191b"
+        ],
+        "light": "#ff8f80",
+        "stars": 0.6,
+        "haze": "#ff9998"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#0d0d0e",
+          "#141415",
+          "#25282d",
+          "#372a2e",
+          "#4e353b"
+        ],
+        "hills": [
+          "#353e48",
+          "#2b3037",
+          "#141416"
+        ],
+        "light": "#bcd4eb",
+        "stars": 1.0,
+        "haze": "#695f62"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#0d0d0e",
+          "#141415",
+          "#25282d",
+          "#372a2e",
+          "#4e353b"
+        ],
+        "hills": [
+          "#353e48",
+          "#2b3037",
+          "#141416"
+        ],
+        "light": "#bcd4eb",
+        "stars": 1.0,
+        "haze": "#695f62"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-shuttle-cockpit-displays.webp",
+    "wallpapers/02-mission-control-consoles.webp",
+    "wallpapers/03-mars-pathfinder-rover.webp",
+    "wallpapers/04-satellite-ground-station-console.webp",
+    "wallpapers/05-guidance-computer-keypad.webp",
+    "wallpapers/06-australia.webp",
+    "wallpapers/07-latvia.webp"
+  ]
+}

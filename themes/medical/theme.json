@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "medical",
+  "name": "Medical",
+  "mode": "light",
+  "group": "field",
+  "colors": {
+    "accent": "#1aa3a3",
+    "background": "#f4fbfb",
+    "surface": "#e1f0f0",
+    "text": "#123336",
+    "muted": "#6b8f92"
+  },
+  "terminal": {
+    "background": "#f4fbfb",
+    "foreground": "#123336",
+    "black": "#6b8f92",
+    "brightBlack": "#6b8f92",
+    "red": "#d64550",
+    "brightRed": "#dc616a",
+    "green": "#2e9e6b",
+    "brightGreen": "#4dad81",
+    "yellow": "#d9b44a",
+    "brightYellow": "#dfbf65",
+    "blue": "#2f78c4",
+    "brightBlue": "#4e8ccd",
+    "purple": "#8a5fbf",
+    "brightPurple": "#9c77c9",
+    "cyan": "#1aa3a3",
+    "brightCyan": "#3cb1b1",
+    "white": "#123336",
+    "brightWhite": "#597072"
+  },
+  "sky": {
+    "sun": "#f6ecd2",
+    "sunLow": "#f1caa7",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#050f10",
+          "#081718",
+          "#0f2830",
+          "#1b2836",
+          "#282f45"
+        ],
+        "hills": [
+          "#103c40",
+          "#0e3134",
+          "#081819"
+        ],
+        "light": "#82aedc",
+        "stars": 1.0,
+        "haze": "#545e68"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#071213",
+          "#102b36",
+          "#0f3e3f",
+          "#115051",
+          "#525330"
+        ],
+        "hills": [
+          "#104446",
+          "#0e3537",
+          "#0a1a1c"
+        ],
+        "light": "#5fbfbf",
+        "stars": 0.9,
+        "haze": "#4c7c7c"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#163b53",
+          "#136263",
+          "#7aac76",
+          "#ddbc5c",
+          "#e6ce89"
+        ],
+        "hills": [
+          "#366c59",
+          "#244d43",
+          "#0a2022"
+        ],
+        "light": "#e8d292",
+        "stars": 0.15,
+        "haze": "#e6cd85"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#235a93",
+          "#2f78c4",
+          "#5fa2cd",
+          "#afcdad",
+          "#a3dada"
+        ],
+        "hills": [
+          "#2c6878",
+          "#1f4a55",
+          "#0d222c"
+        ],
+        "light": "#f4e8c9",
+        "stars": 0.0,
+        "haze": "#c3dac2"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#296aac",
+          "#2f78c4",
+          "#639ad3",
+          "#76c8c8",
+          "#bfe5e5"
+        ],
+        "hills": [
+          "#2e657a",
+          "#204956",
+          "#0d222c"
+        ],
+        "light": "#f7f0db",
+        "stars": 0.0,
+        "haze": "#98d6d6"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#2a6cb0",
+          "#4486ca",
+          "#8591d1",
+          "#ebb380",
+          "#ecdaa4"
+        ],
+        "hills": [
+          "#3a627a",
+          "#274756",
+          "#0f242d"
+        ],
+        "light": "#f0e1b7",
+        "stars": 0.0,
+        "haze": "#f0c6a0"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#453d69",
+          "#b5747e",
+          "#e08a3c",
+          "#d9b44a",
+          "#e6ce89"
+        ],
+        "hills": [
+          "#5b6045",
+          "#3a4537",
+          "#1c2225"
+        ],
+        "light": "#e08a3c",
+        "stars": 0.1,
+        "haze": "#e2c777"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#081517",
+          "#323452",
+          "#483f6e",
+          "#b5747e",
+          "#dc9f43"
+        ],
+        "hills": [
+          "#244557",
+          "#1a3641",
+          "#0e1b20"
+        ],
+        "light": "#e27d84",
+        "stars": 0.6,
+        "haze": "#c8979e"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#050f10",
+          "#081718",
+          "#0f2830",
+          "#1b2836",
+          "#282f45"
+        ],
+        "hills": [
+          "#103c40",
+          "#0e3134",
+          "#081819"
+        ],
+        "light": "#82aedc",
+        "stars": 1.0,
+        "haze": "#545e68"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#050f10",
+          "#081718",
+          "#0f2830",
+          "#1b2836",
+          "#282f45"
+        ],
+        "hills": [
+          "#103c40",
+          "#0e3134",
+          "#081819"
+        ],
+        "light": "#82aedc",
+        "stars": 1.0,
+        "haze": "#545e68"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-the-clinic-after-hours.webp",
+    "wallpapers/02-pharmacy-green-light.webp",
+    "wallpapers/03-prosthetics-workshop.webp",
+    "wallpapers/04-seed-bank-room.webp",
+    "wallpapers/05-the-herbalist-and-the-printer.webp",
+    "wallpapers/06-first-web-server-physics-lab.webp",
+    "wallpapers/07-unix-workstation-lab.webp"
+  ]
+}

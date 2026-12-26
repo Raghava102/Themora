@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "gruvbox",
+  "name": "Gruvbox",
+  "mode": "dark",
+  "group": "classic",
+  "colors": {
+    "accent": "#7daea3",
+    "background": "#282828",
+    "surface": "#3c3836",
+    "text": "#d4be98",
+    "muted": "#7c6f64"
+  },
+  "terminal": {
+    "background": "#282828",
+    "foreground": "#d4be98",
+    "black": "#3c3836",
+    "brightBlack": "#7c6f64",
+    "red": "#ea6962",
+    "brightRed": "#ed807a",
+    "green": "#a9b665",
+    "brightGreen": "#b6c17c",
+    "yellow": "#d8a657",
+    "brightYellow": "#deb370",
+    "blue": "#7daea3",
+    "brightBlue": "#90bab1",
+    "purple": "#d3869b",
+    "brightPurple": "#da98aa",
+    "cyan": "#89b482",
+    "brightCyan": "#9bbf95",
+    "white": "#d4be98",
+    "brightWhite": "#e1d2b7"
+  },
+  "sky": {
+    "sun": "#f5e9d5",
+    "sunLow": "#f2c9b6",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#121212",
+          "#1c1c1c",
+          "#2f3332",
+          "#3f302f",
+          "#533635"
+        ],
+        "hills": [
+          "#4e3e36",
+          "#3e3530",
+          "#1c1c1c"
+        ],
+        "light": "#b1cec8",
+        "stars": 1.0,
+        "haze": "#6f6463"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#161616",
+          "#32312f",
+          "#513d33",
+          "#6b4a3b",
+          "#645338"
+        ],
+        "hills": [
+          "#5a4236",
+          "#453730",
+          "#201f1f"
+        ],
+        "light": "#eaab8d",
+        "stars": 0.9,
+        "haze": "#90776c"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#413d3a",
+          "#845842",
+          "#dc965a",
+          "#dcaf68",
+          "#e6c592"
+        ],
+        "hills": [
+          "#8c6244",
+          "#624a38",
+          "#282321"
+        ],
+        "light": "#e8ca9a",
+        "stars": 0.15,
+        "haze": "#e5c38e"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#5e827a",
+          "#7daea3",
+          "#b0bbac",
+          "#d0cea7",
+          "#d0e1cd"
+        ],
+        "hills": [
+          "#7c6f61",
+          "#595149",
+          "#282d2c"
+        ],
+        "light": "#f3e4cd",
+        "stars": 0.0,
+        "haze": "#dcdabd"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#6e998f",
+          "#7daea3",
+          "#9ec2ba",
+          "#b8d2b4",
+          "#deeadc"
+        ],
+        "hills": [
+          "#767166",
+          "#55534c",
+          "#282d2c"
+        ],
+        "light": "#f7eddd",
+        "stars": 0.0,
+        "haze": "#caddc7"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#709d93",
+          "#8ab6ac",
+          "#c7a9a1",
+          "#ecb195",
+          "#ecd2ab"
+        ],
+        "hills": [
+          "#84685d",
+          "#5e4d47",
+          "#292e2d"
+        ],
+        "light": "#efdbbc",
+        "stars": 0.0,
+        "haze": "#f1c4b0"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#7f4542",
+          "#e6785f",
+          "#e1875c",
+          "#d8a657",
+          "#e6c592"
+        ],
+        "hills": [
+          "#8e5c45",
+          "#634639",
+          "#332724"
+        ],
+        "light": "#e1875c",
+        "stars": 0.1,
+        "haze": "#e2bc81"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#1a1a1a",
+          "#623c39",
+          "#854744",
+          "#e6785f",
+          "#dc965a"
+        ],
+        "hills": [
+          "#6d453c",
+          "#503934",
+          "#252020"
+        ],
+        "light": "#f09691",
+        "stars": 0.6,
+        "haze": "#ec9a87"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#121212",
+          "#1c1c1c",
+          "#2f3332",
+          "#3f302f",
+          "#533635"
+        ],
+        "hills": [
+          "#4e3e36",
+          "#3e3530",
+          "#1c1c1c"
+        ],
+        "light": "#b1cec8",
+        "stars": 1.0,
+        "haze": "#6f6463"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#121212",
+          "#1c1c1c",
+          "#2f3332",
+          "#3f302f",
+          "#533635"
+        ],
+        "hills": [
+          "#4e3e36",
+          "#3e3530",
+          "#1c1c1c"
+        ],
+        "light": "#b1cec8",
+        "stars": 1.0,
+        "haze": "#6f6463"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-italy.webp",
+    "wallpapers/02-greece.webp",
+    "wallpapers/03-spain.webp",
+    "wallpapers/04-the-guitar-luthier.webp",
+    "wallpapers/05-workshop-of-clocks.webp",
+    "wallpapers/06-hungary.webp",
+    "wallpapers/07-retro-computer-restoration-workshop.webp"
+  ]
+}

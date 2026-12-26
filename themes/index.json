@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "udaya",
+      "name": "Udaya",
+      "mode": "dark",
+      "group": "udaya",
+      "accent": "#ff8a4c",
+      "background": "#1c1730",
+      "wallpapers": 7
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#7aa2f7",
+      "background": "#1a1b26",
+      "wallpapers": 7
+    },
+    {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#89b4fa",
+      "background": "#1e1e2e",
+      "wallpapers": 7
+    },
+    {
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte",
+      "mode": "light",
+      "group": "classic",
+      "accent": "#1e66f5",
+      "background": "#eff1f5",
+      "wallpapers": 7
+    },
+    {
+      "id": "ethereal",
+      "name": "Ethereal",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#7d82d9",
+      "background": "#060B1E",
+      "wallpapers": 7
+    },
+    {
+      "id": "everforest",
+      "name": "Everforest",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#7fbbb3",
+      "background": "#2d353b",
+      "wallpapers": 7
+    },
+    {
+      "id": "flexoki-light",
+      "name": "Flexoki Light",
+      "mode": "light",
+      "group": "classic",
+      "accent": "#205EA6",
+      "background": "#FFFCF0",
+      "wallpapers": 7
+    },
+    {
+      "id": "gruvbox",
+      "name": "Gruvbox",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#7daea3",
+      "background": "#282828",
+      "wallpapers": 7
+    },
+    {
+      "id": "hackerman",
+      "name": "Hackerman",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#82FB9C",
+      "background": "#0B0C16",
+      "wallpapers": 7
+    },
+    {
+      "id": "jade-horse",
+      "name": "Jade Horse",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#8bcbb1",
+      "background": "#142620",
+      "wallpapers": 7
+    },
+    {
+      "id": "kanagawa",
+      "name": "Kanagawa",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#dcd7ba",
+      "background": "#1f1f28",
+      "wallpapers": 7
+    },
+    {
+      "id": "last-horizon",
+      "name": "Last Horizon",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#b59790",
+      "background": "#0c0b0c",
+      "wallpapers": 7
+    },
+    {
+      "id": "lumon",
+      "name": "Lumon",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#8bc9eb",
+      "background": "#16242d",
+      "wallpapers": 7
+    },
+    {
+      "id": "lupine",
+      "name": "Lupine",
+      "mode": "light",
+      "group": "classic",
+      "accent": "#3264eb",
+      "background": "#fafafa",
+      "wallpapers": 7
+    },
+    {
+      "id": "matte-black",
+      "name": "Matte Black",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#e68e0d",
+      "background": "#121212",
+      "wallpapers": 7
+    },
+    {
+      "id": "miasma",
+      "name": "Miasma",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#78824b",
+      "background": "#222222",
+      "wallpapers": 7
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#81a1c1",
+      "background": "#2e3440",
+      "wallpapers": 7
+    },
+    {
+      "id": "osaka-jade",
+      "name": "Osaka Jade",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#509475",
+      "background": "#0c1512",
+      "wallpapers": 7
+    },
+    {
+      "id": "retro-82",
+      "name": "Retro 82",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#faa968",
+      "background": "#05182e",
+      "wallpapers": 7
+    },
+    {
+      "id": "ristretto",
+      "name": "Ristretto",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#f38d70",
+      "background": "#2c2525",
+      "wallpapers": 7
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "mode": "light",
+      "group": "classic",
+      "accent": "#56949f",
+      "background": "#faf4ed",
+      "wallpapers": 7
+    },
+    {
+      "id": "solitude",
+      "name": "Solitude",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#798186",
+      "background": "#101315",
+      "wallpapers": 7
+    },
+    {
+      "id": "starship",
+      "name": "Starship",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#ff9f0a",
+      "background": "#1c1c1e",
+      "wallpapers": 7
+    },
+    {
+      "id": "vantablack",
+      "name": "Vantablack",
+      "mode": "dark",
+      "group": "classic",
+      "accent": "#8d8d8d",
+      "background": "#000000",
+      "wallpapers": 7
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "mode": "light",
+      "group": "classic",
+      "accent": "#6e6e6e",
+      "background": "#ffffff",
+      "wallpapers": 7
+    },
+    {
+      "id": "diya",
+      "name": "Diya",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#ff8c2e",
+      "background": "#150f0c",
+      "wallpapers": 7
+    },
+    {
+      "id": "deccan",
+      "name": "Deccan",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#f08a3c",
+      "background": "#17110d",
+      "wallpapers": 7
+    },
+    {
+      "id": "backwaters",
+      "name": "Backwaters",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#4cc47a",
+      "background": "#0c1713",
+      "wallpapers": 7
+    },
+    {
+      "id": "himalaya",
+      "name": "Himalaya",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#2fb4c8",
+      "background": "#0e1524",
+      "wallpapers": 7
+    },
+    {
+      "id": "coast",
+      "name": "Coast",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#ff9f43",
+      "background": "#13151f",
+      "wallpapers": 7
+    },
+    {
+      "id": "metro",
+      "name": "Metro",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#ffd479",
+      "background": "#0d1320",
+      "wallpapers": 7
+    },
+    {
+      "id": "gulabi",
+      "name": "Gulabi",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#ff7aa8",
+      "background": "#1c1016",
+      "wallpapers": 7
+    },
+    {
+      "id": "dunes",
+      "name": "Dunes",
+      "mode": "dark",
+      "group": "place",
+      "accent": "#f7c55a",
+      "background": "#1a120a",
+      "wallpapers": 7
+    },
+    {
+      "id": "developer",
+      "name": "Developer",
+      "mode": "dark",
+      "group": "field",
+      "accent": "#58a6ff",
+      "background": "#0d1117",
+      "wallpapers": 7
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber",
+      "mode": "dark",
+      "group": "field",
+      "accent": "#39ff14",
+      "background": "#0a0f0a",
+      "wallpapers": 7
+    },
+    {
+      "id": "student",
+      "name": "Student",
+      "mode": "dark",
+      "group": "field",
+      "accent": "#ffd84d",
+      "background": "#1b2233",
+      "wallpapers": 7
+    },
+    {
+      "id": "designer",
+      "name": "Designer",
+      "mode": "dark",
+      "group": "field",
+      "accent": "#ff6bd6",
+      "background": "#18141c",
+      "wallpapers": 7
+    },
+    {
+      "id": "gamer",
+      "name": "Gamer",
+      "mode": "dark",
+      "group": "field",
+      "accent": "#00ff9c",
+      "background": "#0b0710",
+      "wallpapers": 7
+    },
+    {
+      "id": "medical",
+      "name": "Medical",
+      "mode": "light",
+      "group": "field",
+      "accent": "#1aa3a3",
+      "background": "#f4fbfb",
+      "wallpapers": 7
+    },
+    {
+      "id": "commerce",
+      "name": "Commerce",
+      "mode": "dark",
+      "group": "field",
+      "accent": "#e6c35c",
+      "background": "#0e1628",
+      "wallpapers": 7
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "mode": "dark",
+      "group": "field",
+      "accent": "#ff5c8a",
+      "background": "#1a0f1f",
+      "wallpapers": 7
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock",
+      "mode": "dark",
+      "group": "udaya",
+      "accent": "#14b3c9",
+      "background": "#071a1f",
+      "wallpapers": 7
+    },
+    {
+      "id": "marigold",
+      "name": "Marigold",
+      "mode": "dark",
+      "group": "udaya",
+      "accent": "#ffa51f",
+      "background": "#1e0d0d",
+      "wallpapers": 7
+    },
+    {
+      "id": "monsoon",
+      "name": "Monsoon",
+      "mode": "dark",
+      "group": "udaya",
+      "accent": "#5aa9e6",
+      "background": "#111a1f",
+      "wallpapers": 7
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus",
+      "mode": "light",
+      "group": "udaya",
+      "accent": "#d4589a",
+      "background": "#fbf3f6",
+      "wallpapers": 7
+    },
+    {
+      "id": "sandalwood",
+      "name": "Sandalwood",
+      "mode": "light",
+      "group": "udaya",
+      "accent": "#b8742a",
+      "background": "#f8f0e3",
+      "wallpapers": 7
+    },
+    {
+      "id": "neelam",
+      "name": "Neelam",
+      "mode": "dark",
+      "group": "udaya",
+      "accent": "#5b8cff",
+      "background": "#0b1030",
+      "wallpapers": 7
+    },
+    {
+      "id": "chai",
+      "name": "Chai",
+      "mode": "dark",
+      "group": "udaya",
+      "accent": "#d9a067",
+      "background": "#1c1511",
+      "wallpapers": 7
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula",
+      "mode": "dark",
+      "group": "udaya",
+      "accent": "#b46bff",
+      "background": "#0f0a1f",
+      "wallpapers": 7
+    },
+    {
+      "id": "glacier",
+      "name": "Glacier",
+      "mode": "light",
+      "group": "udaya",
+      "accent": "#1a9cc0",
+      "background": "#f2f7fb",
+      "wallpapers": 7
+    }
+  ]
+}

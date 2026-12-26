@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "cyber",
+  "name": "Cyber",
+  "mode": "dark",
+  "group": "field",
+  "colors": {
+    "accent": "#39ff14",
+    "background": "#0a0f0a",
+    "surface": "#121a12",
+    "text": "#b8f5b8",
+    "muted": "#4f7a4f"
+  },
+  "terminal": {
+    "background": "#0a0f0a",
+    "foreground": "#b8f5b8",
+    "black": "#121a12",
+    "brightBlack": "#4f7a4f",
+    "red": "#ff5f5f",
+    "brightRed": "#ff7777",
+    "green": "#39ff14",
+    "brightGreen": "#57ff37",
+    "yellow": "#d7ff5f",
+    "brightYellow": "#ddff77",
+    "blue": "#5fafff",
+    "brightBlue": "#77bbff",
+    "purple": "#af87ff",
+    "brightPurple": "#bb99ff",
+    "cyan": "#5fffd7",
+    "brightCyan": "#77ffdd",
+    "white": "#b8f5b8",
+    "brightWhite": "#cdf8cd"
+  },
+  "sky": {
+    "sun": "#f5ffd7",
+    "sunLow": "#ffdbb7",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#040704",
+          "#070a07",
+          "#101810",
+          "#121c12",
+          "#192719"
+        ],
+        "hills": [
+          "#15400e",
+          "#102c0c",
+          "#080a08"
+        ],
+        "light": "#9fcfff",
+        "stars": 1.0,
+        "haze": "#4d554d"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#060806",
+          "#121c12",
+          "#14440c",
+          "#1b650e",
+          "#276150"
+        ],
+        "hills": [
+          "#17500d",
+          "#11350c",
+          "#080d08"
+        ],
+        "light": "#74ff5a",
+        "stars": 0.9,
+        "haze": "#548c4a"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#1f2f1f",
+          "#22870f",
+          "#4cff76",
+          "#6fffdb",
+          "#beffbe"
+        ],
+        "hills": [
+          "#2a9333",
+          "#1d5c22",
+          "#0a1908"
+        ],
+        "light": "#e7ff9f",
+        "stars": 0.15,
+        "haze": "#93ffe4"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#3b5c3b",
+          "#4f7a4f",
+          "#77b470",
+          "#94ffad",
+          "#b0ffa1"
+        ],
+        "hills": [
+          "#3a7830",
+          "#264c20",
+          "#0f170f"
+        ],
+        "light": "#f3ffcf",
+        "stars": 0.0,
+        "haze": "#afffc2"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#466b46",
+          "#4f7a4f",
+          "#7b9b7b",
+          "#88ff72",
+          "#c8ffbd"
+        ],
+        "hills": [
+          "#3c6f34",
+          "#274723",
+          "#0f170f"
+        ],
+        "light": "#f7ffdf",
+        "stars": 0.0,
+        "haze": "#a6ff95"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#476e47",
+          "#618761",
+          "#7b9b7b",
+          "#7eff66",
+          "#ebffaf"
+        ],
+        "hills": [
+          "#3c6f34",
+          "#274723",
+          "#111911"
+        ],
+        "light": "#efffbf",
+        "stars": 0.0,
+        "haze": "#9eff8c"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#293f29",
+          "#44bc32",
+          "#39ff14",
+          "#d7ff5f",
+          "#e5ff97"
+        ],
+        "hills": [
+          "#249310",
+          "#195c0d",
+          "#0e1f0c"
+        ],
+        "light": "#ffaf5f",
+        "stars": 0.1,
+        "haze": "#e1ff87"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#060a06",
+          "#1f2f1f",
+          "#2b422b",
+          "#44bc32",
+          "#88ff3a"
+        ],
+        "hills": [
+          "#1f4f18",
+          "#163412",
+          "#0a0f0a"
+        ],
+        "light": "#ff8f8f",
+        "stars": 0.6,
+        "haze": "#73cd65"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#040704",
+          "#070a07",
+          "#101810",
+          "#121c12",
+          "#192719"
+        ],
+        "hills": [
+          "#15400e",
+          "#102c0c",
+          "#080a08"
+        ],
+        "light": "#9fcfff",
+        "stars": 1.0,
+        "haze": "#4d554d"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#040704",
+          "#070a07",
+          "#101810",
+          "#121c12",
+          "#192719"
+        ],
+        "hills": [
+          "#15400e",
+          "#102c0c",
+          "#080a08"
+        ],
+        "light": "#9fcfff",
+        "stars": 1.0,
+        "haze": "#4d554d"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-hacker-convention-laptop.webp",
+    "wallpapers/02-colocation-cage-cabling.webp",
+    "wallpapers/03-linux-phone-kill-switches.webp",
+    "wallpapers/04-curtain-of-cables.webp",
+    "wallpapers/05-network-node-cabinet.webp",
+    "wallpapers/06-the-cable-junction-hut.webp",
+    "wallpapers/07-the-radio-pirate.webp"
+  ]
+}

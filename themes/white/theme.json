@@ -1,0 +1,229 @@
+{
+  "$schema": "../../schema/theme.schema.json",
+  "id": "white",
+  "name": "White",
+  "mode": "light",
+  "group": "classic",
+  "colors": {
+    "accent": "#6e6e6e",
+    "background": "#ffffff",
+    "surface": "#c0c0c0",
+    "text": "#000000",
+    "muted": "#c0c0c0"
+  },
+  "terminal": {
+    "background": "#ffffff",
+    "foreground": "#000000",
+    "black": "#c0c0c0",
+    "brightBlack": "#c0c0c0",
+    "red": "#2a2a2a",
+    "brightRed": "#4a4a4a",
+    "green": "#3a3a3a",
+    "brightGreen": "#585858",
+    "yellow": "#4a4a4a",
+    "brightYellow": "#656565",
+    "blue": "#1a1a1a",
+    "brightBlue": "#3c3c3c",
+    "purple": "#2e2e2e",
+    "brightPurple": "#4d4d4d",
+    "cyan": "#3e3e3e",
+    "brightCyan": "#5b5b5b",
+    "white": "#000000",
+    "brightWhite": "#4c4c4c"
+  },
+  "sky": {
+    "sun": "#d2d2d2",
+    "sunLow": "#aeaeae",
+    "keys": [
+      {
+        "hour": 0,
+        "sky": [
+          "#000000",
+          "#000000",
+          "#020202",
+          "#060606",
+          "#0a0a0a"
+        ],
+        "hills": [
+          "#060606",
+          "#030303",
+          "#000000"
+        ],
+        "light": "#767676",
+        "stars": 1.0,
+        "haze": "#444444"
+      },
+      {
+        "hour": 5.4,
+        "sky": [
+          "#000000",
+          "#030303",
+          "#0a0a0a",
+          "#111111",
+          "#191919"
+        ],
+        "hills": [
+          "#090909",
+          "#050505",
+          "#000000"
+        ],
+        "light": "#6d6d6d",
+        "stars": 0.9,
+        "haze": "#4c4c4c"
+      },
+      {
+        "hour": 6.5,
+        "sky": [
+          "#080808",
+          "#171717",
+          "#3c3c3c",
+          "#5c5c5c",
+          "#898989"
+        ],
+        "hills": [
+          "#1a1a1a",
+          "#0f0f0f",
+          "#020202"
+        ],
+        "light": "#929292",
+        "stars": 0.15,
+        "haze": "#858585"
+      },
+      {
+        "hour": 8.5,
+        "sky": [
+          "#141414",
+          "#1a1a1a",
+          "#575757",
+          "#8f8f8f",
+          "#b2b2b2"
+        ],
+        "hills": [
+          "#242424",
+          "#151515",
+          "#030303"
+        ],
+        "light": "#c9c9c9",
+        "stars": 0.0,
+        "haze": "#ababab"
+      },
+      {
+        "hour": 12.5,
+        "sky": [
+          "#171717",
+          "#1a1a1a",
+          "#535353",
+          "#8b8b8b",
+          "#c9c9c9"
+        ],
+        "hills": [
+          "#232323",
+          "#141414",
+          "#030303"
+        ],
+        "light": "#dbdbdb",
+        "stars": 0.0,
+        "haze": "#a8a8a8"
+      },
+      {
+        "hour": 16.3,
+        "sky": [
+          "#171717",
+          "#313131",
+          "#5b5b5b",
+          "#757575",
+          "#a4a4a4"
+        ],
+        "hills": [
+          "#252525",
+          "#161616",
+          "#050505"
+        ],
+        "light": "#b7b7b7",
+        "stars": 0.0,
+        "haze": "#989898"
+      },
+      {
+        "hour": 17.7,
+        "sky": [
+          "#151515",
+          "#2c2c2c",
+          "#2a2a2a",
+          "#4a4a4a",
+          "#898989"
+        ],
+        "hills": [
+          "#141414",
+          "#0c0c0c",
+          "#050505"
+        ],
+        "light": "#4a4a4a",
+        "stars": 0.1,
+        "haze": "#777777"
+      },
+      {
+        "hour": 18.8,
+        "sky": [
+          "#000000",
+          "#0e0e0e",
+          "#161616",
+          "#2c2c2c",
+          "#3a3a3a"
+        ],
+        "hills": [
+          "#0d0d0d",
+          "#070707",
+          "#020202"
+        ],
+        "light": "#6a6a6a",
+        "stars": 0.6,
+        "haze": "#616161"
+      },
+      {
+        "hour": 20.2,
+        "sky": [
+          "#000000",
+          "#000000",
+          "#020202",
+          "#060606",
+          "#0a0a0a"
+        ],
+        "hills": [
+          "#060606",
+          "#030303",
+          "#000000"
+        ],
+        "light": "#767676",
+        "stars": 1.0,
+        "haze": "#444444"
+      },
+      {
+        "hour": 24,
+        "sky": [
+          "#000000",
+          "#000000",
+          "#020202",
+          "#060606",
+          "#0a0a0a"
+        ],
+        "hills": [
+          "#060606",
+          "#030303",
+          "#000000"
+        ],
+        "light": "#767676",
+        "stars": 1.0,
+        "haze": "#444444"
+      }
+    ]
+  },
+  "wallpapers": [
+    "wallpapers/01-greenland.webp",
+    "wallpapers/02-antarctica.webp",
+    "wallpapers/03-switzerland.webp",
+    "wallpapers/04-translucent-all-in-one.webp",
+    "wallpapers/05-white-plastic-laptop-dorm.webp",
+    "wallpapers/06-the-fishmonger-ice.webp",
+    "wallpapers/07-ice-cream-truck-winter.webp"
+  ]
+}
