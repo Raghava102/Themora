@@ -157,6 +157,25 @@ mod lock {
 
 // ---------- wallpapers ----------
 
+/// Up to 4 tries, waiting 1, 3 and 6 seconds, because GitHub sometimes answers "busy".
+fn download(url: &str) -> Result<Vec<u8>, String> {
+    let mut last = String::new();
+    for wait in [0u64, 1, 3, 6] {
+        std::thread::sleep(std::time::Duration::from_secs(wait));
+        match ureq::get(url).timeout(std::time::Duration::from_secs(60)).call() {
+            Ok(resp) => {
+                let mut bytes = Vec::new();
+                match std::io::Read::read_to_end(&mut resp.into_reader(), &mut bytes) {
+                    Ok(_) => return Ok(bytes),
+                    Err(e) => last = e.to_string(),
+                }
+            }
+            Err(e) => last = e.to_string(),
+        }
+    }
+    Err(format!("couldn't download the wallpaper ({last}). Are you online?"))
+}
+
 fn wallpapers(ui: &Ui, t: &Theme, all: bool) -> Result<Vec<PathBuf>, String> {
     let dir = store::dir().join("wallpapers").join(&t.id);
     std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
@@ -168,9 +187,7 @@ fn wallpapers(ui: &Ui, t: &Theme, all: bool) -> Result<Vec<PathBuf>, String> {
         if !jpg.exists() {
             ui.step(&format!("Getting wallpaper {} of {}", i + 1, list.len()), 5 + (i as u32 * 40 / list.len() as u32));
             let url = format!("{WALLPAPER_BASE}/{}/{}", t.id, w);
-            let resp = ureq::get(&url).call().map_err(|e| format!("couldn't download the wallpaper ({e}). Are you online?"))?;
-            let mut bytes = Vec::new();
-            std::io::Read::read_to_end(&mut resp.into_reader(), &mut bytes).map_err(|e| e.to_string())?;
+            let bytes = download(&url)?;
             let img = image::load_from_memory(&bytes).map_err(|e| format!("wallpaper: {e}"))?.to_rgb8();
             let mut buf = Vec::new();
             image::codecs::jpeg::JpegEncoder::new_with_quality(&mut buf, 92).encode_image(&img).map_err(|e| e.to_string())?;
