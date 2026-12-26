@@ -48,7 +48,12 @@ Check ((Get $P 'AppsUseLightTheme') -eq 1) 'second theme: light mode'
 
 Run '--undo'
 Check ((Get $P 'AppsUseLightTheme') -eq $before.light) 'mode back'
-Check ((U32 (Get $D 'AccentColor')) -eq $before.accent) 'accent back'
+$acc = U32 (Get $D 'AccentColor')
+Write-Host "accent after undo: $acc (before: $($before.accent))"
+# On a fresh machine there was no AccentColor at all; Windows writes its own default
+# back once ours is removed. Either way none of Themora's colours may remain.
+Check (($acc -eq $before.accent) -or ($null -eq $before.accent -and $acc -notin @(4290879873, 4294272542))) 'accent back'
+Check ($null -eq (Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Accent' -Name AccentPalette -ErrorAction SilentlyContinue) -or $null -ne $before.accent) 'no Themora accent palette left' 
 Check ((Get $C 'Arrow') -eq $before.arrow) 'cursor back'
 Check ((Get 'HKCU:\Control Panel\Desktop' 'WallPaper') -eq $before.wall) 'wallpaper back'
 Check ((Get-Content "$wt\settings.json" -Raw) -match '"colorScheme": "Campbell"') 'Terminal scheme back'
