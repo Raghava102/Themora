@@ -1,0 +1,57 @@
+# Applies a theme with the built app, checks Windows really changed, then
+# undoes it and checks everything is back. Runs on GitHub's Windows machines.
+param([string]$Exe)
+$ErrorActionPreference = 'Stop'
+
+function Run([string]$a) {
+    $p = Start-Process $Exe -ArgumentList $a -Wait -PassThru -NoNewWindow -RedirectStandardOutput out.txt -RedirectStandardError err.txt
+    Get-Content out.txt, err.txt
+    if ($p.ExitCode -ne 0) { throw "themora $a failed ($($p.ExitCode))" }
+}
+function U32($v) { if ($null -eq $v) { return $null }; [BitConverter]::ToUInt32([BitConverter]::GetBytes([int32]$v), 0) }
+function Get($path, $name) { (Get-ItemProperty -Path $path -Name $name -ErrorAction SilentlyContinue).$name }
+function Check($ok, $what) { if (-not $ok) { throw "FAILED: $what" } else { Write-Host "ok: $what" } }
+
+$P = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize'
+$D = 'HKCU:\Software\Microsoft\Windows\DWM'
+$C = 'HKCU:\Control Panel\Cursors'
+New-Item -Path $P -Force | Out-Null; New-Item -Path $D -Force | Out-Null
+
+# a Windows Terminal and VS Code settings file, as a user might have them
+$wt = "$env:LOCALAPPDATA\Microsoft\Windows Terminal"
+New-Item -ItemType Directory -Force $wt | Out-Null
+Set-Content "$wt\settings.json" "{ // mine`n `"profiles`": { `"defaults`": { `"colorScheme`": `"Campbell`" }, `"list`": [] },`n `"schemes`": [], }"
+$vs = "$env:APPDATA\Code\User"
+New-Item -ItemType Directory -Force $vs | Out-Null
+Set-Content "$vs\settings.json" '{ "editor.fontSize": 14, "workbench.colorTheme": "Monokai" }'
+
+$before = @{
+    light  = Get $P 'AppsUseLightTheme'
+    accent = U32 (Get $D 'AccentColor')
+    arrow  = Get $C 'Arrow'
+    wall   = Get 'HKCU:\Control Panel\Desktop' 'WallPaper'
+}
+Write-Host "before: $($before | ConvertTo-Json -Compress)"
+
+Run '--apply nord wallpaper,mode,accent,titlebars,cursor,terminal,vscode'
+Check ((Get $P 'AppsUseLightTheme') -eq 0) 'dark mode on'
+Check ((U32 (Get $D 'AccentColor')) -eq 0xffc1a181) 'accent is Nord blue'
+Check ((Get $D 'ColorPrevalence') -eq 1) 'title bars use the accent'
+Check ((Get $C 'Arrow') -like '*Themora*arrow.cur') 'cursor file set'
+Check (Test-Path (Get $C 'Arrow')) 'cursor file exists'
+Check ((Get 'HKCU:\Control Panel\Desktop' 'WallPaper') -like '*Themora*nord*') 'wallpaper set'
+Check ((Get-Content "$wt\settings.json" -Raw) -match '"colorScheme": "Themora Nord"') 'Windows Terminal scheme'
+Check ((Get-Content "$vs\settings.json" -Raw) -match 'Default Dark Modern') 'VS Code theme'
+
+Run '--apply catppuccin-latte mode,accent,terminal'
+Check ((Get $P 'AppsUseLightTheme') -eq 1) 'second theme: light mode'
+
+Run '--undo'
+Check ((Get $P 'AppsUseLightTheme') -eq $before.light) 'mode back'
+Check ((U32 (Get $D 'AccentColor')) -eq $before.accent) 'accent back'
+Check ((Get $C 'Arrow') -eq $before.arrow) 'cursor back'
+Check ((Get 'HKCU:\Control Panel\Desktop' 'WallPaper') -eq $before.wall) 'wallpaper back'
+Check ((Get-Content "$wt\settings.json" -Raw) -match '"colorScheme": "Campbell"') 'Terminal scheme back'
+Check (-not ((Get-Content "$wt\settings.json" -Raw) -match 'Themora')) 'no Themora left in Terminal'
+Check ((Get-Content "$vs\settings.json" -Raw) -match 'Monokai') 'VS Code theme back'
+Write-Host 'All checks passed.'

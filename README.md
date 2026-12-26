@@ -17,8 +17,11 @@ One click changes the colours, wallpaper, dark or light mode, terminal and apps 
   sunrise-to-night sky.
 - **An open format** (`theme.json`), so anyone can use these themes in their own app or
   make a new one. See [docs/FORMAT.md](docs/FORMAT.md).
-- **Apps for Windows and Mac** are coming next. They will apply a theme to the whole
-  system in one click, and undo it in one click.
+- **Themora for Windows** (in `app/`): pick a theme, see it live, press Apply. It changes
+  the wallpaper, dark or light mode, accent colour, title bars, mouse cursor, lock screen,
+  Windows Terminal and VS Code together, and Undo puts your own look back exactly.
+  File Explorer, the taskbar, Start, right-click menus and folder icons come next.
+  The Mac version follows.
 
 ## The themes
 
@@ -68,6 +71,19 @@ Every theme folder has its wallpapers in `wallpapers/` and its colours in `theme
 - **Accent colour:** copy `colors.accent` into your system's accent colour setting.
 - **Terminal:** `terminal` uses Windows Terminal's colour names, so it pastes straight in
   as a colour scheme.
+
+## Build the app
+
+Themora for Windows is Rust + [Tauri](https://tauri.app). On Windows, with Rust and Node installed:
+
+```
+cd app
+npx @tauri-apps/cli@2 build
+```
+
+The installer lands in `target/release/bundle/nsis/`. GitHub builds and tests it on every
+push (`.github/workflows/windows.yml`): it applies a theme, checks Windows changed, undoes
+it and checks everything is back. After changing a theme, run `python3 tools/make_app_data.py`.
 
 ## Make your own theme
 

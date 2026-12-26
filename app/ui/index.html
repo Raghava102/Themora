@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Themora</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" class="bg"></div>
+<main class="app">
+  <header class="top">
+    <span class="logo" aria-hidden="true"></span>
+    <b>Themora</b>
+    <span class="dim" id="count">50 themes</span>
+  </header>
+  <div class="body">
+    <section class="left">
+      <nav class="tabs" id="tabs" aria-label="Theme groups"></nav>
+      <input id="search" class="search" type="search" placeholder="Search themes" aria-label="Search themes">
+      <div class="grid" id="grid" role="listbox" aria-label="Themes"></div>
+    </section>
+    <section class="right">
+      <div class="preview" id="preview" aria-label="Preview">
+        <div class="win" id="pwin">
+          <div class="win-title"><span class="dot-accent">▣</span><b>File Explorer</b><span class="sp"></span><span class="dim">─ ☐ ✕</span></div>
+          <div class="win-body">
+            <div class="win-side">
+              <div class="sel">⌂ Home</div><div>▤ Documents</div><div>▧ Pictures</div><div>♪ Music</div>
+            </div>
+            <div class="win-files" id="files"></div>
+          </div>
+        </div>
+        <div class="term" id="pterm">
+          <div><span data-t="green">you@pc</span> <span data-t="blue">~/code</span> $ git status</div>
+          <div>On branch <span data-t="cyan">main</span></div>
+          <div data-t="red">&nbsp; modified: app.py</div>
+          <div data-t="green">&nbsp; new file: theme.json</div>
+          <div><span data-t="purple">✓</span> <span data-t="yellow">2 changes</span></div>
+        </div>
+        <div class="bar" id="pbar"></div>
+      </div>
+      <div class="name-row"><h1 id="name">Udaya</h1><span class="dim" id="sub"></span></div>
+      <div class="chips" id="chips" role="group" aria-label="What changes"></div>
+      <label class="switch-row"><button type="button" class="switch" id="rotate" role="switch" aria-checked="false"><span></span></button>
+        Change the wallpaper every 2 hours (all 7 pictures)</label>
+      <p class="note">Coming next: File Explorer, the taskbar, Start, right-click menus and folder icons in the theme's colours.</p>
+      <div class="sp"></div>
+      <div class="progress" id="progress" hidden><div id="progress-bar"></div></div>
+      <div class="actions">
+        <button type="button" class="apply" id="apply">Apply</button>
+        <button type="button" class="undo" id="undo">↶ Undo</button>
+        <span class="status" id="status" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
