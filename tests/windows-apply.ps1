@@ -35,7 +35,7 @@ Write-Host "before: $($before | ConvertTo-Json -Compress)"
 
 Run '--apply nord wallpaper,mode,accent,titlebars,cursor,terminal,vscode'
 Check ((Get $P 'AppsUseLightTheme') -eq 0) 'dark mode on'
-Check ((U32 (Get $D 'AccentColor')) -eq 0xffc1a181) 'accent is Nord blue'
+Check ((U32 (Get $D 'AccentColor')) -eq 4290879873) 'accent is Nord blue (0xFFC1A181)'
 Check ((Get $D 'ColorPrevalence') -eq 1) 'title bars use the accent'
 Check ((Get $C 'Arrow') -like '*Themora*arrow.cur') 'cursor file set'
 Check (Test-Path (Get $C 'Arrow')) 'cursor file exists'
