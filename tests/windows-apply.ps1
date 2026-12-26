@@ -53,7 +53,10 @@ Write-Host "accent after undo: $acc (before: $($before.accent))"
 # On a fresh machine there was no AccentColor at all; Windows writes its own default
 # back once ours is removed. Either way none of Themora's colours may remain.
 Check (($acc -eq $before.accent) -or ($null -eq $before.accent -and $acc -notin @(4290879873, 4294272542))) 'accent back'
-Check ($null -eq (Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Accent' -Name AccentPalette -ErrorAction SilentlyContinue) -or $null -ne $before.accent) 'no Themora accent palette left' 
+$pal = Get 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Accent' 'AccentPalette'
+$mid = if ($pal) { '{0:x2}{1:x2}{2:x2}' -f $pal[12], $pal[13], $pal[14] } else { '' }
+Write-Host "accent palette middle after undo: $mid"
+Check ($mid -notin @('81a1c1', '1e66f5')) 'no Themora colour left in the accent palette'
 Check ((Get $C 'Arrow') -eq $before.arrow) 'cursor back'
 Check ((Get 'HKCU:\Control Panel\Desktop' 'WallPaper') -eq $before.wall) 'wallpaper back'
 Check ((Get-Content "$wt\settings.json" -Raw) -match '"colorScheme": "Campbell"') 'Terminal scheme back'
