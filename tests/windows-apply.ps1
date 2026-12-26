@@ -8,7 +8,7 @@ function Run([string]$a) {
     Get-Content out.txt, err.txt
     if ($p.ExitCode -ne 0) { throw "themora $a failed ($($p.ExitCode))" }
 }
-function U32($v) { if ($null -eq $v) { return $null }; [BitConverter]::ToUInt32([BitConverter]::GetBytes([int32]$v), 0) }
+function U32($v) { if ($null -eq $v) { return $null }; $n = [int64]$v; if ($n -lt 0) { $n += 4294967296 }; return $n }
 function Get($path, $name) { (Get-ItemProperty -Path $path -Name $name -ErrorAction SilentlyContinue).$name }
 function Check($ok, $what) { if (-not $ok) { throw "FAILED: $what" } else { Write-Host "ok: $what" } }
 
